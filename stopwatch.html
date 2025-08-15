@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Colorful Animated Stopwatch</title>
+  <link rel="stylesheet" href="stopwatch.css">
+</head>
+<body>
+  <!-- Animated Floating Shapes -->
+  <div class="bubbles">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <div class="container">
+    <div class="stopwatch-card">
+      <h1>Stopwatch</h1>
+      <div id="time-display">00:00:00.00</div>
+      <div class="buttons">
+        <button id="startBtn" class="sw-btn">Start</button>
+        <button id="pauseBtn" class="sw-btn" disabled>Pause</button>
+        <button id="resetBtn" class="sw-btn" disabled>Reset</button>
+        <button id="lapBtn" class="sw-btn" disabled>Lap</button>
+      </div>
+      <div class="details">
+        <div>Total Time: <span id="totalTime">00:00:00.00</span></div>
+        <div>Best Lap: <span id="bestLap">--</span></div>
+        <div>Average Lap: <span id="avgLap">--</span></div>
+        <div>Total Laps: <span id="lapCount">0</span></div>
+      </div>
+      <ul id="laps"></ul>
+    </div>
+  </div>
+  <script src="stopwatch.js"></script>
+</body>
+</html>
